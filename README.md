@@ -4,7 +4,44 @@ Welcome to my GitHub profile! I am a frontend developer from **Baku, Azerbaijan*
 
 # 🎯 Projects 
 
-### ⚽️ **[Neftchi PFK](https://neftchi.az)** (Ongoing)
+### ⚽️ **[Neftchi PFK](https://neftchi.az)** 
+
+- **Frontend**: Built with **Next.js 15** (App Router) and **Sass**.
+- **Live Match Center**:
+  - Real-time scores and live match updates
+  - Match statistics, lineups, and fixtures
+- **League Standings**:
+  - Dynamic league tables
+  - Competition rankings and season overview
+- **Fixtures & Results**:
+  - Match schedules
+  - Results and fixture history
+- **Teams & Players**:
+  - Detailed team, player, and coach profiles
+- **News & Media**:
+  - Latest news and match reports
+  - Photo galleries and video content
+- **Transfers**:
+  - Transfer news
+  - Squad updates and player movements
+- **Ticketing**:
+  - Match ticket information
+  - Ticket purchase integration
+- **Responsive Design**:
+  - Optimized for desktop, tablet, and mobile devices
+- **Internationalization (i18n)**:
+  - Multi-language support
+- **Content Management**:
+  - CMS-powered content management
+- **Accessibility**:
+  - Built following modern web accessibility standards
+- **Secure Architecture**:
+  - Secure API integration
+  - Scalable frontend architecture
+- **SEO & Performance**:
+  - Optimized for fast loading
+  - SEO-friendly routing
+  - Improved Core Web Vitals
 
 ---
 
