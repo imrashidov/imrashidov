@@ -62,5 +62,6 @@
 
 | | Project | Highlights |
 |:-:|:--|:--|
+| <img src="https://crimbo.xyz/apple-touch-icon.png" width="24" height="24" align="absmiddle" alt=""> | **[Crimbo](https://crimbo.xyz)** | Window manager for multi-monitor setups on Windows and macOS |
 | <img src="https://cdn.simpleicons.org/npm" width="24" height="24" align="absmiddle" alt=""> | **[please-fast-next](https://www.npmjs.com/package/please-fast-next)** | CLI that scaffolds a production-ready Next.js project |
 | <img src="https://qargadili.vercel.app/favicon-96x96.png" width="24" height="24" align="absmiddle" alt=""> | **[Qarğa Dili](https://qargadili.vercel.app)** | Crow Language text converter, installable as a PWA |
